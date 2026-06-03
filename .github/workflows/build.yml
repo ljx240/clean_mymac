@@ -1,0 +1,101 @@
+name: Build
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    name: Build and Test
+    runs-on: macos-14
+
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Select Xcode
+      run: sudo xcode-select -s /Applications/Xcode_15.2.app
+
+    - name: Show Environment
+      run: |
+        swift --version
+        xcodebuild -version
+        uname -m
+
+    - name: Build
+      run: |
+        xcodebuild clean build \
+          -project CleanMac.xcodeproj \
+          -scheme CleanMac \
+          -destination 'platform=macOS' \
+          -configuration Debug \
+          | xcpretty
+
+    - name: Build Release
+      run: |
+        xcodebuild clean build \
+          -project CleanMac.xcodeproj \
+          -scheme CleanMac \
+          -destination 'platform=macOS' \
+          -configuration Release \
+          | xcpretty
+
+  release:
+    name: Create Release
+    needs: build
+    runs-on: macos-14
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Select Xcode
+      run: sudo xcode-select -s /Applications/Xcode_15.2.app
+
+    - name: Build Release
+      run: |
+        xcodebuild clean build \
+          -project CleanMac.xcodeproj \
+          -scheme CleanMac \
+          -destination 'platform=macOS' \
+          -configuration Release \
+          -derivedDataPath build \
+          | xcpretty
+
+    - name: Create DMG
+      run: |
+        # Create DMG staging directory
+        mkdir -p build/dmg-staging
+
+        # Copy app
+        cp -R build/Build/Products/Release/CleanMac.app build/dmg-staging/
+
+        # Create Applications symlink
+        ln -sf /Applications build/dmg-staging/Applications
+
+        # Create DMG
+        hdiutil create \
+          -volname "CleanMac" \
+          -srcfolder build/dmg-staging \
+          -ov \
+          -format UDZO \
+          -imagekey zlib-level=9 \
+          build/CleanMac.dmg
+
+    - name: Upload DMG
+      uses: actions/upload-artifact@v4
+      with:
+        name: CleanMac-DMG
+        path: build/CleanMac.dmg
+
+    - name: Create GitHub Release
+      if: startsWith(github.ref, 'refs/tags/v')
+      uses: softprops/action-gh-release@v1
+      with:
+        files: build/CleanMac.dmg
+        generate_release_notes: true
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

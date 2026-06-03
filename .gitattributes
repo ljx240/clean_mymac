@@ -1,0 +1,103 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Xcode
+*.pbxproj binary
+*.xcworkspace binary
+*.xcodeproj binary
+*.xcuserdata binary
+*.xcscmblueprint binary
+*.xccheckout binary
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.icns binary
+*.tiff binary
+*.tif binary
+*.bmp binary
+*.webp binary
+*.svg text
+
+# Fonts
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+
+# Archives
+*.zip binary
+*.tar.gz binary
+*.rar binary
+*.7z binary
+*.dmg binary
+*.pkg binary
+
+# Swift
+*.swift text diff=swift
+
+# Objective-C
+*.h text
+*.m text
+*.mm text
+
+# Interface Builder
+*.storyboard text
+*.xib text
+
+# Property Lists
+*.plist text
+*.entitlements text
+
+# Project files
+*.pbxproj text
+*.xcscheme text
+*.xcworkspacedata text
+*.xcuserstate text
+
+# Shell scripts
+*.sh text eol=lf
+*.bash text eol=lf
+*.zsh text eol=lf
+
+# Markdown
+*.md text diff=markdown
+
+# YAML
+*.yml text
+*.yaml text
+
+# JSON
+*.json text
+
+# XML
+*.xml text
+
+# HTML
+*.html text
+
+# CSS
+*.css text
+
+# JavaScript
+*.js text
+
+# Configuration
+*.cfg text
+*.conf text
+*.ini text
+*.env text
+
+# Documentation
+*.txt text
+*.rtf text
+*.pdf binary
+*.doc binary
+*.docx binary
+
+# Git
+.gitignore text
+.gitattributes text
