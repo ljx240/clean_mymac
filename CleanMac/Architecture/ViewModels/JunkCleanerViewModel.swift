@@ -109,7 +109,7 @@ final class JunkCleanerViewModel {
         // 执行清理
         for item in safeItems {
             do {
-                try await FileManager.default.trashItem(at: item.filePath, resultingItemURL: nil)
+                try FileManager.default.trashItem(at: item.filePath, resultingItemURL: nil)
             } catch {
                 print("清理失败: \(item.filePath.path) - \(error)")
             }

@@ -30,6 +30,17 @@ struct SidebarView: View {
                     .tracking(0.5)
             }
 
+            // MARK: - 开发者工具区
+            Section {
+                sidebarItem(.dockerCleaner)
+            } header: {
+                Text("开发者工具")
+                    .font(.system(size: 11, weight: .semibold))
+                    .foregroundStyle(DS.textTertiary)
+                    .textCase(.uppercase)
+                    .tracking(0.5)
+            }
+
             // MARK: - 分析区
             Section {
                 sidebarItem(.diskVisualizer)

@@ -66,9 +66,9 @@ final class DuplicateFinderViewModel {
                 minimumSize: minSize
             )
 
-            let files = await FileEnumerator.enumerateDirectory(at: directory, options: options) { count, bytes in
-                filesScanned += count
-            }
+            let files = await FileEnumerator.enumerateDirectory(at: directory, options: options)
+
+            filesScanned += files.count
 
             for file in files {
                 let size = file.fileSize
@@ -212,7 +212,7 @@ final class DuplicateFinderViewModel {
 
         for url in filesToDelete {
             do {
-                try await FileManager.default.trashItem(at: url, resultingItemURL: nil)
+                try FileManager.default.trashItem(at: url, resultingItemURL: nil)
             } catch {
                 print("无法删除: \(url.path) - \(error)")
             }

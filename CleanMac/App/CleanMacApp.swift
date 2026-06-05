@@ -88,6 +88,7 @@ enum AppTab: String, CaseIterable, Identifiable {
     case appUninstaller
     case duplicateFinder
     case diskVisualizer
+    case dockerCleaner
 
     var id: String { rawValue }
 
@@ -98,6 +99,7 @@ enum AppTab: String, CaseIterable, Identifiable {
         case .appUninstaller: return "app.badge.minus"
         case .duplicateFinder: return "doc.on.doc"
         case .diskVisualizer: return "chart.pie"
+        case .dockerCleaner: return "shippingbox"
         }
     }
 
@@ -108,6 +110,7 @@ enum AppTab: String, CaseIterable, Identifiable {
         case .appUninstaller: return "应用卸载"
         case .duplicateFinder: return "重复查找"
         case .diskVisualizer: return "磁盘分析"
+        case .dockerCleaner: return "Docker"
         }
     }
 }

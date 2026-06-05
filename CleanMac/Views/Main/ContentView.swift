@@ -32,6 +32,8 @@ struct ContentView: View {
             DuplicateFinderView()
         case .diskVisualizer:
             DiskVisualizerView()
+        case .dockerCleaner:
+            DockerCleanerView()
         }
     }
 }

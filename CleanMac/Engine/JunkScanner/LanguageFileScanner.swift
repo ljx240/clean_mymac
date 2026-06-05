@@ -64,12 +64,12 @@ actor LanguageFileScanner {
             if !isPreferred {
                 // 计算目录大小
                 var dirSize: UInt64 = 0
-                if let enumerator = FileManager.default.enumerator(
+                if let contents = try? FileManager.default.contentsOfDirectory(
                     at: item,
                     includingPropertiesForKeys: [.fileSizeKey],
                     options: .skipsHiddenFiles
                 ) {
-                    for case let fileURL as URL in enumerator {
+                    for fileURL in contents {
                         dirSize += UInt64((try? fileURL.resourceValues(forKeys: [.fileSizeKey]))?.fileSize ?? 0)
                     }
                 }

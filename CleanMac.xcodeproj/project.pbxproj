@@ -22,9 +22,11 @@
 		29EAF0E26D0F5537FA9575D5 /* TreemapChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAF38A171E50C1038A07B8D8 /* TreemapChartView.swift */; };
 		32C93FDDA9CAFD434EFADCAE /* JunkResultsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9E2DBF6D909C3763E5F90F3 /* JunkResultsSection.swift */; };
 		3783FD54E4C27F2923F07B5F /* DuplicateGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABF4829F5E2E502D77CED29 /* DuplicateGroup.swift */; };
+		4D614D560BB737B019B8171C /* DockerCleanerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E248343048F328843F32799D /* DockerCleanerView.swift */; };
 		4E08468F63AD967E4EB02DB8 /* SafetyLevelExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 281F96DEEAA1724916976555 /* SafetyLevelExtension.swift */; };
 		521F30487830A22F63D67590 /* ScannerProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F7F5E7030B1E7BE0E0AFF8F /* ScannerProtocol.swift */; };
 		5E024A791D4C85B2FED0EE5C /* JunkScannerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9D6D44D4AAFFAE2A990D468 /* JunkScannerEngine.swift */; };
+		6029C36444601462880D4210 /* DockerDiskAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78464E1A9735479069C46DF6 /* DockerDiskAnalyzer.swift */; };
 		698C99B4625215C116E95426 /* DuplicateFinderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A403878972F726C5D32CCFDC /* DuplicateFinderViewModel.swift */; };
 		69EC06FE2D98B75BB19B01F4 /* URLExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70ADF3AEA0BF960CE1371AF5 /* URLExtensions.swift */; };
 		6D08E532C118EF022708E22E /* DiskVisualizerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30DFA48A52A2620887BA9017 /* DiskVisualizerView.swift */; };
@@ -34,15 +36,18 @@
 		9398320E1D81B454280A2844 /* CleanerProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F503D2DBB50CBE45F500DE9 /* CleanerProtocol.swift */; };
 		947FD643C5E6229AB78E49F6 /* SafetyGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F5DC8DDD94165419261AD33 /* SafetyGuard.swift */; };
 		97808B6D40686565BF31CDC9 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65128A94D1911CB15214BC9E /* SidebarView.swift */; };
+		9E44739FF6001092485AD031 /* DockerCleanerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A14795F0EE39C72E1A5FC8A /* DockerCleanerViewModel.swift */; };
 		A548300FA4DBEA853A0CC357 /* UniversalBinaryScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96A437B918107245323EF654 /* UniversalBinaryScanner.swift */; };
 		A7F43BA5F036EF3C160FCBF8 /* JunkCleanerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01856233D51BFC874E9B52D2 /* JunkCleanerViewModel.swift */; };
 		B0B42DE751EB412979CBCD3C /* SunburstChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B45572C6BD3B367D7EB9DCD3 /* SunburstChartView.swift */; };
 		B2E16293B5DCC9FCEB2A6C10 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 08BB891BF5B0EABEAB937F33 /* Assets.xcassets */; };
+		B2E6BCF792204F7B18EA85E9 /* DockerVMDiskAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0135D41857079CCC25034A3D /* DockerVMDiskAnalyzer.swift */; };
 		BD078F97B86239BD3B645435 /* DiskVisualizerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8AFF960C22D0E00642E1D87 /* DiskVisualizerViewModel.swift */; };
 		C8FA9D0A96D8C886C5160AE1 /* CleanupReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92F13B011B065A0C4B775B99 /* CleanupReport.swift */; };
 		C98EC78B5DA549BCC52223C9 /* DiskSpaceMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39D8A9C5D5A6AEE1006DA939 /* DiskSpaceMonitor.swift */; };
 		CEBE56D8C873A83CD067A33A /* JunkScanResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FA34171DE1315748C7A7331 /* JunkScanResult.swift */; };
 		D23242D21D53F8CD86AA5394 /* DateExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0BE74405FBE8CB892D5C5E8 /* DateExtensions.swift */; };
+		D7ACCC370E352F8230558680 /* DockerScannerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4A578F757C7B835F46A9F8 /* DockerScannerEngine.swift */; };
 		E67BF61340ED1CE4B93ABCBD /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9917C1B126F625C98A697F78 /* AppInfo.swift */; };
 		EB6BE7E4D8399FA14BE52142 /* ScanButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB1CAD0A49E274EF2CDC1367 /* ScanButtonView.swift */; };
 		EE1E8E87D152E4874A4DDFC5 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB071B84AF7972E80AC20C32 /* DashboardView.swift */; };
@@ -52,6 +57,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		0135D41857079CCC25034A3D /* DockerVMDiskAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockerVMDiskAnalyzer.swift; sourceTree = "<group>"; };
 		01856233D51BFC874E9B52D2 /* JunkCleanerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JunkCleanerViewModel.swift; sourceTree = "<group>"; };
 		08BB891BF5B0EABEAB937F33 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		15CB264AE6622A24D0D387FD /* CleanMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CleanMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -61,11 +67,14 @@
 		30DFA48A52A2620887BA9017 /* DiskVisualizerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskVisualizerView.swift; sourceTree = "<group>"; };
 		39D8A9C5D5A6AEE1006DA939 /* DiskSpaceMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskSpaceMonitor.swift; sourceTree = "<group>"; };
 		39DD44BB8BC92C20FF2EA9D8 /* CircularProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularProgressView.swift; sourceTree = "<group>"; };
+		5A14795F0EE39C72E1A5FC8A /* DockerCleanerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockerCleanerViewModel.swift; sourceTree = "<group>"; };
 		5F5DC8DDD94165419261AD33 /* SafetyGuard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafetyGuard.swift; sourceTree = "<group>"; };
 		65128A94D1911CB15214BC9E /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
 		698467A256E9544569600B98 /* LanguageFileScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageFileScanner.swift; sourceTree = "<group>"; };
 		7042298831A2C93F1E954C41 /* AppDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDetailView.swift; sourceTree = "<group>"; };
 		70ADF3AEA0BF960CE1371AF5 /* URLExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLExtensions.swift; sourceTree = "<group>"; };
+		78464E1A9735479069C46DF6 /* DockerDiskAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockerDiskAnalyzer.swift; sourceTree = "<group>"; };
+		7E4A578F757C7B835F46A9F8 /* DockerScannerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockerScannerEngine.swift; sourceTree = "<group>"; };
 		7F7F5E7030B1E7BE0E0AFF8F /* ScannerProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerProtocol.swift; sourceTree = "<group>"; };
 		83B1BA59E5D1B943BAC134ED /* AppUninstallerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUninstallerViewModel.swift; sourceTree = "<group>"; };
 		849B211FC3930AFB1DB5DB2A /* ScannableItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannableItem.swift; sourceTree = "<group>"; };
@@ -90,6 +99,7 @@
 		D9E2DBF6D909C3763E5F90F3 /* JunkResultsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JunkResultsSection.swift; sourceTree = "<group>"; };
 		E086B031475FCDE4E3731907 /* DiskUsage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskUsage.swift; sourceTree = "<group>"; };
 		E115A9FB4A89AC947F53148E /* ScanProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanProgress.swift; sourceTree = "<group>"; };
+		E248343048F328843F32799D /* DockerCleanerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockerCleanerView.swift; sourceTree = "<group>"; };
 		E8AFF960C22D0E00642E1D87 /* DiskVisualizerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskVisualizerViewModel.swift; sourceTree = "<group>"; };
 		E99327E153C8C7391065A2AC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		EAF38A171E50C1038A07B8D8 /* TreemapChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreemapChartView.swift; sourceTree = "<group>"; };
@@ -116,6 +126,7 @@
 			children = (
 				DD89E1B1D26A485D05D9763A /* AppUninstaller */,
 				28460DEE3298B27EB9B77640 /* Core */,
+				83F2CE96DA755ECFE0FA5764 /* DockerScanner */,
 				C61FEFD8253739C733F091D7 /* DuplicateFinder */,
 				008AF05937EBE8E4548FDC44 /* JunkScanner */,
 			);
@@ -157,6 +168,7 @@
 				90653CA4B90CAB7DDF1DEB47 /* AppUninstaller */,
 				72A3E5BC64821436270192FF /* Components */,
 				A135A67E93B22B758EF7FCD7 /* DiskVisualizer */,
+				5D142786ECC8B5D5028D7EBA /* DockerCleaner */,
 				63936BE436B4A9E2C44AA31B /* DuplicateFinder */,
 				5E3E9089F4B4FED3C7E577E8 /* JunkCleaner */,
 				F787695B883D8A7D11DB4D4F /* Main */,
@@ -190,6 +202,14 @@
 				E99327E153C8C7391065A2AC /* Info.plist */,
 			);
 			path = Resources;
+			sourceTree = "<group>";
+		};
+		5D142786ECC8B5D5028D7EBA /* DockerCleaner */ = {
+			isa = PBXGroup;
+			children = (
+				E248343048F328843F32799D /* DockerCleanerView.swift */,
+			);
+			path = DockerCleaner;
 			sourceTree = "<group>";
 		};
 		5E3E9089F4B4FED3C7E577E8 /* JunkCleaner */ = {
@@ -250,6 +270,16 @@
 			path = Components;
 			sourceTree = "<group>";
 		};
+		83F2CE96DA755ECFE0FA5764 /* DockerScanner */ = {
+			isa = PBXGroup;
+			children = (
+				78464E1A9735479069C46DF6 /* DockerDiskAnalyzer.swift */,
+				7E4A578F757C7B835F46A9F8 /* DockerScannerEngine.swift */,
+				0135D41857079CCC25034A3D /* DockerVMDiskAnalyzer.swift */,
+			);
+			path = DockerScanner;
+			sourceTree = "<group>";
+		};
 		848CC90CB7DA4E7B389E52FD = {
 			isa = PBXGroup;
 			children = (
@@ -282,6 +312,7 @@
 			children = (
 				83B1BA59E5D1B943BAC134ED /* AppUninstallerViewModel.swift */,
 				E8AFF960C22D0E00642E1D87 /* DiskVisualizerViewModel.swift */,
+				5A14795F0EE39C72E1A5FC8A /* DockerCleanerViewModel.swift */,
 				A403878972F726C5D32CCFDC /* DuplicateFinderViewModel.swift */,
 				01856233D51BFC874E9B52D2 /* JunkCleanerViewModel.swift */,
 			);
@@ -412,6 +443,11 @@
 				6F4202AECF1AD40FB74C7FB1 /* DiskUsage.swift in Sources */,
 				6D08E532C118EF022708E22E /* DiskVisualizerView.swift in Sources */,
 				BD078F97B86239BD3B645435 /* DiskVisualizerViewModel.swift in Sources */,
+				4D614D560BB737B019B8171C /* DockerCleanerView.swift in Sources */,
+				9E44739FF6001092485AD031 /* DockerCleanerViewModel.swift in Sources */,
+				6029C36444601462880D4210 /* DockerDiskAnalyzer.swift in Sources */,
+				D7ACCC370E352F8230558680 /* DockerScannerEngine.swift in Sources */,
+				B2E6BCF792204F7B18EA85E9 /* DockerVMDiskAnalyzer.swift in Sources */,
 				0A945973C0F5A813D6055D36 /* DuplicateFinderView.swift in Sources */,
 				698C99B4625215C116E95426 /* DuplicateFinderViewModel.swift in Sources */,
 				3783FD54E4C27F2923F07B5F /* DuplicateGroup.swift in Sources */,

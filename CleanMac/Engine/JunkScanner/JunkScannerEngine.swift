@@ -134,7 +134,7 @@ actor JunkScannerEngine: JunkScanning {
             return []
         }
 
-        let options = EnumerationOptions(
+        let _ = EnumerationOptions(
             includeHiddenFiles: true,
             includeSubdirectories: false
         )
